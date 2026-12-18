@@ -1,4 +1,4 @@
-# FTL Pro Fidelity E40 on AVT video
+# FTL Pro Fidelity mode on AVT video
 
 Sociaro measured **eight objective metrics** for video upscaling to 3840 × 2160 at 60 fps. This is a vendor-run comparison using the [AVT dataset](https://github.com/Telecommunication-Telemedia-Assessment/AVT-VQDB-UHD-1-VSR) and selected metrics from its [QoMEX 2026 study](https://doi.org/10.1109/QoMEX69967.2026.11618341). Sociaro computed the places below. The study did not evaluate FTL.
 
@@ -21,7 +21,7 @@ Sociaro measured **eight objective metrics** for video upscaling to 3840 × 2160
 | VMAF NEG ↑ | 66.7771 | **1/6** | DOVE · 66.2163 | 67.9403 | **1/10** | Pruna Turbo · 67.8930 |
 | LPIPS-Alex ↓ | 0.360185 | 5/6 | SeedVR2 · 0.303344 | 0.433766 | 7/10 | SeedVR2 · 0.364500 |
 
-↑ Higher is better. ↓ Lower is better. All three PSNR columns use dB. The best other method is the strongest comparator in that column. The 36-input and three-input columns have different competitors. Results refer to the **[P-FID] E40 prerelease**. Each input has equal weight. The [complete results](RESULTS.md) include 3× and 6× separately, a breakdown by scene, individual pilot clips, paired wins and losses, and the effect of removing one scene.
+↑ Higher is better. ↓ Lower is better. All three PSNR columns use dB. The best other method is the strongest comparator in that column. The 36-input and three-input columns have different competitors. We tested **FTL Pro Fidelity mode** on every input. Each input has equal weight. The [complete results](RESULTS.md) include 3× and 6× separately, a breakdown by scene, individual pilot clips, paired wins and losses, and the effect of removing one scene.
 
 ### How stable are the results?
 
