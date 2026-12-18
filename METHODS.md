@@ -1,6 +1,6 @@
 # Measurement protocol
 
-This is a retrospective, vendor-run comparison by Sociaro on [AVT-VQDB-UHD-1-VSR](https://github.com/Telecommunication-Telemedia-Assessment/AVT-VQDB-UHD-1-VSR). Results refer to the tested outputs, including one prerelease build of FTL. The AVT authors did not test or endorse FTL. Their [QoMEX paper](https://doi.org/10.1109/QoMEX69967.2026.11618341) evaluates quality metrics using a separate human study. These tables contain objective scores only. They do not predict audience preferences.
+This is a retrospective, vendor-run comparison by Sociaro on [AVT-VQDB-UHD-1-VSR](https://github.com/Telecommunication-Telemedia-Assessment/AVT-VQDB-UHD-1-VSR). The file hashes in the [score ledger](data/scores.csv) identify the exact outputs we tested. The AVT authors did not test or endorse FTL. Their [QoMEX paper](https://doi.org/10.1109/QoMEX69967.2026.11618341) evaluates quality metrics using a separate human study. These tables contain objective scores only. They do not predict audience preferences.
 
 ## Matched inputs
 
@@ -27,7 +27,7 @@ The comparison includes neural methods. The standalone interpolation baseline is
 | Source | Coverage | Method |
 | --- | ---: | --- |
 | AVT | 5 × 36 | Published scores for DOVE, Topaz Rhea, SCST, SeedVR2 and Topaz Starlight Mini. [Pinned index](https://github.com/Telecommunication-Telemedia-Assessment/AVT-VQDB-UHD-1-VSR/blob/ceb52f7717d78b8639fa0cb2b499dde57e180cba/dataset.json) and [raw measurements](https://github.com/Telecommunication-Telemedia-Assessment/AVT-VQDB-UHD-1-VSR/tree/ceb52f7717d78b8639fa0cb2b499dde57e180cba/metrics). |
-| Sociaro | 36 | [P-FID] FTL Pro Fidelity E40, 2160p, native 60 fps, 8-bit HEVC, CQ 15. The same candidate was used for every input. |
+| Sociaro | 36 | FTL Pro Fidelity mode, 2160p, native 60 fps, 8-bit HEVC, CQ 15. All 36 inputs used the same settings. |
 | Sociaro | 3 + 3 | Topaz Starlight 2.7 and Starlight Fast 3 via [fal](https://fal.ai/models/topaz/upscale/video/generative/api), factor 3, 60 fps. All six delivered files are 8-bit HEVC. |
 | Sociaro | 6 + 5 | Pruna P-Video-Upscale with target 4K, 60 fps, Turbo enabled or disabled. All 11 delivered files are 8-bit H.264. Standard has no successful result for Water. |
 

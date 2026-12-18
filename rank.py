@@ -10,11 +10,11 @@ import re
 
 HERE = Path(__file__).resolve().parent
 DATA = HERE / 'data' / 'scores.csv'
-FTL = 'ftl-pro-fidelity-e40'
+FTL = 'ftl-pro-fidelity'
 ARCHIVE = ('dove', 'rhea', 'scst', 'seedvr2', 'starlightmini')
 BASE = (FTL, *ARCHIVE)
 NAMES = {
-    FTL: 'FTL Pro Fidelity E40',
+    FTL: 'FTL Pro Fidelity mode',
     'rhea': 'Topaz Rhea',
     'starlightmini': 'Topaz Starlight Mini',
     'seedvr2': 'SeedVR2',
